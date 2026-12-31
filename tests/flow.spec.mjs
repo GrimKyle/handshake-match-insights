@@ -13,7 +13,8 @@ test('API, evidence, graduation and a reversible simulation', async ({page})=>{
   await page.getByText('Graduation date outside range').click();
   await expect(page.getByText(/Field of study · Matches/)).toBeVisible();
   await page.locator('.chip').filter({hasText:'Python'}).click();
-  await expect(page.getByText(/Built REST APIs in Python/)).toBeVisible();
+  const skills = page.getByRole('tabpanel', { name: 'Skills breakdown' });
+  await expect(skills.getByText(/Built REST APIs in Python/)).toBeVisible();
   await page.getByRole('tab',{name:'What if?'}).click();
   await page.locator('.choice').filter({hasText:'React'}).click();
   await expect(page.locator('.simulation')).toContainText('92%');
