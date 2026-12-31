@@ -1,0 +1,6 @@
+* text=auto
+*.png binary
+*.pdf binary
+*.ttf binary
+demo/index.html linguist-generated=true
+frontend/src/icons.tsx linguist-generated=true

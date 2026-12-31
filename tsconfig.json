@@ -1,0 +1,11 @@
+{
+  "compilerOptions": {
+    "target": "ES2023", "lib": ["ES2023","DOM","DOM.Iterable"],
+    "module": "ESNext", "moduleResolution": "Bundler",
+    "types": ["node","vite/client"], "jsx": "react-jsx",
+    "strict": true, "skipLibCheck": true, "allowImportingTsExtensions": true,
+    "rewriteRelativeImportExtensions": true, "noEmit": true,
+    "erasableSyntaxOnly": true
+  },
+  "include": ["api", "backend", "frontend/src", "shared", "tests", "playwright.config.ts"]
+}
